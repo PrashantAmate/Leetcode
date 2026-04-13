@@ -7,6 +7,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/PrashantAmate/Leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0061-rotate-list](https://github.com/PrashantAmate/Leetcode/tree/master/0061-rotate-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/PrashantAmate/Leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0086-partition-list](https://github.com/PrashantAmate/Leetcode/tree/master/0086-partition-list) |
 | [0141-linked-list-cycle](https://github.com/PrashantAmate/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0237-delete-node-in-a-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/0237-delete-node-in-a-linked-list) |
@@ -19,6 +20,7 @@
 |  |
 | ------- |
 | [0061-rotate-list](https://github.com/PrashantAmate/Leetcode/tree/master/0061-rotate-list) |
+| [0086-partition-list](https://github.com/PrashantAmate/Leetcode/tree/master/0086-partition-list) |
 | [0141-linked-list-cycle](https://github.com/PrashantAmate/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 ## Recursion
