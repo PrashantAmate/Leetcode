@@ -16,12 +16,11 @@ class Solution {
             slow = next;
         }
 
-        while (prev != null) {
-            if (head.val != prev.val) return false;
-            head = head.next;
-            prev = prev.next;
-        }
-
-        return true;
+      while (prev!= null){
+        if(head.val!=prev.val)return false;
+        head = head.next;
+        prev= prev.next;
+      }
+      return true;
     }
 }
