@@ -54,6 +54,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/PrashantAmate/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/PrashantAmate/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/PrashantAmate/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/PrashantAmate/Leetcode/tree/master/0035-search-insert-position) |
@@ -126,9 +127,14 @@
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/PrashantAmate/Leetcode/tree/master/0014-longest-common-prefix) |
 | [1903-largest-odd-number-in-string](https://github.com/PrashantAmate/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 ## Greedy
 |  |
 | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/PrashantAmate/Leetcode/tree/master/1903-largest-odd-number-in-string) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/PrashantAmate/Leetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
