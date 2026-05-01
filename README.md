@@ -81,6 +81,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/PrashantAmate/Leetcode/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/PrashantAmate/Leetcode/tree/master/0136-single-number) |
 ## Sorting
 |  |
@@ -123,11 +124,13 @@
 ## Math
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/PrashantAmate/Leetcode/tree/master/0067-add-binary) |
 | [1903-largest-odd-number-in-string](https://github.com/PrashantAmate/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 ## String
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/PrashantAmate/Leetcode/tree/master/0014-longest-common-prefix) |
+| [0067-add-binary](https://github.com/PrashantAmate/Leetcode/tree/master/0067-add-binary) |
 | [1903-largest-odd-number-in-string](https://github.com/PrashantAmate/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 ## Greedy
 |  |
@@ -137,4 +140,8 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/PrashantAmate/Leetcode/tree/master/0014-longest-common-prefix) |
+## Simulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/PrashantAmate/Leetcode/tree/master/0067-add-binary) |
 <!---LeetCode Topics End-->
