@@ -67,6 +67,7 @@
 | [0075-sort-colors](https://github.com/PrashantAmate/Leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/PrashantAmate/Leetcode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/PrashantAmate/Leetcode/tree/master/0079-word-search) |
+| [0119-pascals-triangle-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PrashantAmate/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/PrashantAmate/Leetcode/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/PrashantAmate/Leetcode/tree/master/0169-majority-element) |
@@ -112,6 +113,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0119-pascals-triangle-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PrashantAmate/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Prefix Sum
 |  |
