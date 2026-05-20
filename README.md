@@ -56,6 +56,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/PrashantAmate/Leetcode/tree/master/0020-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/0234-palindrome-linked-list) |
+| [0682-baseball-game](https://github.com/PrashantAmate/Leetcode/tree/master/0682-baseball-game) |
 ## Array
 |  |
 | ------- |
@@ -77,6 +78,7 @@
 | [0283-move-zeroes](https://github.com/PrashantAmate/Leetcode/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/PrashantAmate/Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/PrashantAmate/Leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [0682-baseball-game](https://github.com/PrashantAmate/Leetcode/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/PrashantAmate/Leetcode/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/PrashantAmate/Leetcode/tree/master/0875-koko-eating-bananas) |
 ## Depth-First Search
@@ -169,6 +171,7 @@
 | ------- |
 | [0043-multiply-strings](https://github.com/PrashantAmate/Leetcode/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/PrashantAmate/Leetcode/tree/master/0067-add-binary) |
+| [0682-baseball-game](https://github.com/PrashantAmate/Leetcode/tree/master/0682-baseball-game) |
 ## Queue
 |  |
 | ------- |
