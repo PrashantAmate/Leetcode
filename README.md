@@ -36,6 +36,7 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/PrashantAmate/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PrashantAmate/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0042-trapping-rain-water](https://github.com/PrashantAmate/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/PrashantAmate/Leetcode/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/PrashantAmate/Leetcode/tree/master/0075-sort-colors) |
 | [0086-partition-list](https://github.com/PrashantAmate/Leetcode/tree/master/0086-partition-list) |
@@ -58,6 +59,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/PrashantAmate/Leetcode/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/PrashantAmate/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0155-min-stack](https://github.com/PrashantAmate/Leetcode/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/PrashantAmate/Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/PrashantAmate/Leetcode/tree/master/0232-implement-queue-using-stacks) |
@@ -74,6 +76,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/PrashantAmate/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/PrashantAmate/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/PrashantAmate/Leetcode/tree/master/0035-search-insert-position) |
+| [0042-trapping-rain-water](https://github.com/PrashantAmate/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0074-search-a-2d-matrix](https://github.com/PrashantAmate/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/PrashantAmate/Leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/PrashantAmate/Leetcode/tree/master/0078-subsets) |
@@ -127,6 +130,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/PrashantAmate/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0119-pascals-triangle-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PrashantAmate/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Prefix Sum
@@ -209,6 +213,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/PrashantAmate/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/PrashantAmate/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [2487-remove-nodes-from-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/2487-remove-nodes-from-linked-list) |
