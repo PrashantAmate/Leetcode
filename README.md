@@ -107,6 +107,7 @@
 | ------- |
 | [0079-word-search](https://github.com/PrashantAmate/Leetcode/tree/master/0079-word-search) |
 | [0100-same-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0100-same-tree) |
+| [0112-path-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0112-path-sum) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 ## Doubly-Linked List
 |  |
@@ -241,13 +242,16 @@
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0100-same-tree) |
+| [0112-path-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0112-path-sum) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0100-same-tree) |
+| [0112-path-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0112-path-sum) |
 | [0322-coin-change](https://github.com/PrashantAmate/Leetcode/tree/master/0322-coin-change) |
 ## Binary Tree
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0100-same-tree) |
+| [0112-path-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0112-path-sum) |
 <!---LeetCode Topics End-->
