@@ -173,6 +173,7 @@
 | [0067-add-binary](https://github.com/PrashantAmate/Leetcode/tree/master/0067-add-binary) |
 | [0202-happy-number](https://github.com/PrashantAmate/Leetcode/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/PrashantAmate/Leetcode/tree/master/0263-ugly-number) |
+| [0292-nim-game](https://github.com/PrashantAmate/Leetcode/tree/master/0292-nim-game) |
 | [0908-smallest-range-i](https://github.com/PrashantAmate/Leetcode/tree/master/0908-smallest-range-i) |
 | [1903-largest-odd-number-in-string](https://github.com/PrashantAmate/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 ## String
@@ -256,4 +257,12 @@
 | ------- |
 | [0100-same-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0100-same-tree) |
 | [0112-path-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0112-path-sum) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/PrashantAmate/Leetcode/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/PrashantAmate/Leetcode/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
