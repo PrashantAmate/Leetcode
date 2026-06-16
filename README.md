@@ -217,6 +217,7 @@
 ## Database
 |  |
 | ------- |
+| [0196-delete-duplicate-emails](https://github.com/PrashantAmate/Leetcode/tree/master/0196-delete-duplicate-emails) |
 | [0197-rising-temperature](https://github.com/PrashantAmate/Leetcode/tree/master/0197-rising-temperature) |
 ## String Matching
 |  |
