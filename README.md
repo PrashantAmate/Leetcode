@@ -27,6 +27,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/PrashantAmate/Leetcode/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/PrashantAmate/Leetcode/tree/master/0202-happy-number) |
+| [0205-isomorphic-strings](https://github.com/PrashantAmate/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/PrashantAmate/Leetcode/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/PrashantAmate/Leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -195,6 +196,7 @@
 | [0065-valid-number](https://github.com/PrashantAmate/Leetcode/tree/master/0065-valid-number) |
 | [0067-add-binary](https://github.com/PrashantAmate/Leetcode/tree/master/0067-add-binary) |
 | [0079-word-search](https://github.com/PrashantAmate/Leetcode/tree/master/0079-word-search) |
+| [0205-isomorphic-strings](https://github.com/PrashantAmate/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/PrashantAmate/Leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/PrashantAmate/Leetcode/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/PrashantAmate/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
