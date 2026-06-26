@@ -5,7 +5,6 @@ class Solution {
 
         ListNode t1 = d1;
         ListNode t2 = d2;
-
         ListNode curr = head;
 
         while (curr != null) {
@@ -18,12 +17,8 @@ class Solution {
             }
             curr = curr.next;
         }
-
-       
         t2.next = null;
-
         t1.next = d2.next;
-
         return d1.next;
     }
 }
