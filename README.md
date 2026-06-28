@@ -258,6 +258,7 @@
 | [1148-article-views-i](https://github.com/PrashantAmate/Leetcode/tree/master/1148-article-views-i) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/PrashantAmate/Leetcode/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1683-invalid-tweets](https://github.com/PrashantAmate/Leetcode/tree/master/1683-invalid-tweets) |
+| [1934-confirmation-rate](https://github.com/PrashantAmate/Leetcode/tree/master/1934-confirmation-rate) |
 ## String Matching
 |  |
 | ------- |
