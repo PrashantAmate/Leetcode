@@ -259,6 +259,7 @@
 | [1148-article-views-i](https://github.com/PrashantAmate/Leetcode/tree/master/1148-article-views-i) |
 | [1251-average-selling-price](https://github.com/PrashantAmate/Leetcode/tree/master/1251-average-selling-price) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/PrashantAmate/Leetcode/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
+| [1527-patients-with-a-condition](https://github.com/PrashantAmate/Leetcode/tree/master/1527-patients-with-a-condition) |
 | [1667-fix-names-in-a-table](https://github.com/PrashantAmate/Leetcode/tree/master/1667-fix-names-in-a-table) |
 | [1683-invalid-tweets](https://github.com/PrashantAmate/Leetcode/tree/master/1683-invalid-tweets) |
 | [1934-confirmation-rate](https://github.com/PrashantAmate/Leetcode/tree/master/1934-confirmation-rate) |
