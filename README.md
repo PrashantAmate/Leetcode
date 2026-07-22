@@ -90,6 +90,7 @@
 | [0503-next-greater-element-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/PrashantAmate/Leetcode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/PrashantAmate/Leetcode/tree/master/0735-asteroid-collision) |
+| [0901-online-stock-span](https://github.com/PrashantAmate/Leetcode/tree/master/0901-online-stock-span) |
 | [2487-remove-nodes-from-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/2487-remove-nodes-from-linked-list) |
 ## Array
 |  |
@@ -325,6 +326,7 @@
 | [0402-remove-k-digits](https://github.com/PrashantAmate/Leetcode/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/PrashantAmate/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0503-next-greater-element-ii) |
+| [0901-online-stock-span](https://github.com/PrashantAmate/Leetcode/tree/master/0901-online-stock-span) |
 | [2487-remove-nodes-from-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/2487-remove-nodes-from-linked-list) |
 ## Design
 |  |
@@ -332,6 +334,7 @@
 | [0155-min-stack](https://github.com/PrashantAmate/Leetcode/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/PrashantAmate/Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/PrashantAmate/Leetcode/tree/master/0232-implement-queue-using-stacks) |
+| [0901-online-stock-span](https://github.com/PrashantAmate/Leetcode/tree/master/0901-online-stock-span) |
 ## Tree
 |  |
 | ------- |
@@ -360,4 +363,8 @@
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/PrashantAmate/Leetcode/tree/master/0148-sort-list) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/PrashantAmate/Leetcode/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
