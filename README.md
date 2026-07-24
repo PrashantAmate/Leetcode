@@ -76,6 +76,7 @@
 | [0024-swap-nodes-in-pairs](https://github.com/PrashantAmate/Leetcode/tree/master/0024-swap-nodes-in-pairs) |
 | [0206-reverse-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/0234-palindrome-linked-list) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/PrashantAmate/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2487-remove-nodes-from-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/2487-remove-nodes-from-linked-list) |
 ## Stack
 |  |
@@ -130,6 +131,7 @@
 | [0875-koko-eating-bananas](https://github.com/PrashantAmate/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [0908-smallest-range-i](https://github.com/PrashantAmate/Leetcode/tree/master/0908-smallest-range-i) |
 | [1260-shift-2d-grid](https://github.com/PrashantAmate/Leetcode/tree/master/1260-shift-2d-grid) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/PrashantAmate/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/PrashantAmate/Leetcode/tree/master/3432-count-partitions-with-even-sum-difference) |
 ## Depth-First Search
 |  |
@@ -214,6 +216,7 @@
 | [0263-ugly-number](https://github.com/PrashantAmate/Leetcode/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/PrashantAmate/Leetcode/tree/master/0292-nim-game) |
 | [0908-smallest-range-i](https://github.com/PrashantAmate/Leetcode/tree/master/0908-smallest-range-i) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/PrashantAmate/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1903-largest-odd-number-in-string](https://github.com/PrashantAmate/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/PrashantAmate/Leetcode/tree/master/3432-count-partitions-with-even-sum-difference) |
 ## String
@@ -256,6 +259,7 @@
 | [0682-baseball-game](https://github.com/PrashantAmate/Leetcode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/PrashantAmate/Leetcode/tree/master/0735-asteroid-collision) |
 | [1260-shift-2d-grid](https://github.com/PrashantAmate/Leetcode/tree/master/1260-shift-2d-grid) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/PrashantAmate/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Queue
 |  |
 | ------- |
@@ -263,6 +267,7 @@
 | [0232-implement-queue-using-stacks](https://github.com/PrashantAmate/Leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0239-sliding-window-maximum](https://github.com/PrashantAmate/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/PrashantAmate/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/PrashantAmate/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Database
 |  |
 | ------- |
