@@ -132,6 +132,7 @@
 | [0908-smallest-range-i](https://github.com/PrashantAmate/Leetcode/tree/master/0908-smallest-range-i) |
 | [1260-shift-2d-grid](https://github.com/PrashantAmate/Leetcode/tree/master/1260-shift-2d-grid) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/PrashantAmate/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2073-time-needed-to-buy-tickets](https://github.com/PrashantAmate/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/PrashantAmate/Leetcode/tree/master/3432-count-partitions-with-even-sum-difference) |
 ## Depth-First Search
 |  |
@@ -260,6 +261,7 @@
 | [0735-asteroid-collision](https://github.com/PrashantAmate/Leetcode/tree/master/0735-asteroid-collision) |
 | [1260-shift-2d-grid](https://github.com/PrashantAmate/Leetcode/tree/master/1260-shift-2d-grid) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/PrashantAmate/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2073-time-needed-to-buy-tickets](https://github.com/PrashantAmate/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 ## Queue
 |  |
 | ------- |
@@ -269,6 +271,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/PrashantAmate/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0933-number-of-recent-calls](https://github.com/PrashantAmate/Leetcode/tree/master/0933-number-of-recent-calls) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/PrashantAmate/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2073-time-needed-to-buy-tickets](https://github.com/PrashantAmate/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 ## Database
 |  |
 | ------- |
