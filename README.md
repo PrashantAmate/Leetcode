@@ -181,6 +181,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/PrashantAmate/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/PrashantAmate/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0070-climbing-stairs](https://github.com/PrashantAmate/Leetcode/tree/master/0070-climbing-stairs) |
 | [0119-pascals-triangle-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PrashantAmate/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/PrashantAmate/Leetcode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
@@ -213,6 +214,7 @@
 | ------- |
 | [0043-multiply-strings](https://github.com/PrashantAmate/Leetcode/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/PrashantAmate/Leetcode/tree/master/0067-add-binary) |
+| [0070-climbing-stairs](https://github.com/PrashantAmate/Leetcode/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/PrashantAmate/Leetcode/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/PrashantAmate/Leetcode/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/PrashantAmate/Leetcode/tree/master/0292-nim-game) |
@@ -395,4 +397,8 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/PrashantAmate/Leetcode/tree/master/0239-sliding-window-maximum) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/PrashantAmate/Leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
