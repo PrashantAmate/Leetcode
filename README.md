@@ -131,6 +131,7 @@
 | [0735-asteroid-collision](https://github.com/PrashantAmate/Leetcode/tree/master/0735-asteroid-collision) |
 | [0875-koko-eating-bananas](https://github.com/PrashantAmate/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [0908-smallest-range-i](https://github.com/PrashantAmate/Leetcode/tree/master/0908-smallest-range-i) |
+| [1046-last-stone-weight](https://github.com/PrashantAmate/Leetcode/tree/master/1046-last-stone-weight) |
 | [1260-shift-2d-grid](https://github.com/PrashantAmate/Leetcode/tree/master/1260-shift-2d-grid) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/PrashantAmate/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/PrashantAmate/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
@@ -398,6 +399,7 @@
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/PrashantAmate/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/PrashantAmate/Leetcode/tree/master/0239-sliding-window-maximum) |
+| [1046-last-stone-weight](https://github.com/PrashantAmate/Leetcode/tree/master/1046-last-stone-weight) |
 ## Monotonic Queue
 |  |
 | ------- |
