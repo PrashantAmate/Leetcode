@@ -106,6 +106,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/PrashantAmate/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/PrashantAmate/Leetcode/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/PrashantAmate/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0059-spiral-matrix-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0074-search-a-2d-matrix](https://github.com/PrashantAmate/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/PrashantAmate/Leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/PrashantAmate/Leetcode/tree/master/0078-subsets) |
@@ -218,6 +219,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0059-spiral-matrix-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0074-search-a-2d-matrix](https://github.com/PrashantAmate/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/PrashantAmate/Leetcode/tree/master/0079-word-search) |
 | [0240-search-a-2d-matrix-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
@@ -272,6 +274,7 @@
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/PrashantAmate/Leetcode/tree/master/0043-multiply-strings) |
+| [0059-spiral-matrix-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/PrashantAmate/Leetcode/tree/master/0067-add-binary) |
 | [0682-baseball-game](https://github.com/PrashantAmate/Leetcode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/PrashantAmate/Leetcode/tree/master/0735-asteroid-collision) |
