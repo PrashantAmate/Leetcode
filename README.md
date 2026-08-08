@@ -345,6 +345,7 @@
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/PrashantAmate/Leetcode/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 | [3421-find-students-who-improved](https://github.com/PrashantAmate/Leetcode/tree/master/3421-find-students-who-improved) |
 | [3436-find-valid-emails](https://github.com/PrashantAmate/Leetcode/tree/master/3436-find-valid-emails) |
+| [3586-find-covid-recovery-patients](https://github.com/PrashantAmate/Leetcode/tree/master/3586-find-covid-recovery-patients) |
 ## String Matching
 |  |
 | ------- |
