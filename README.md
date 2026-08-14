@@ -28,6 +28,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/PrashantAmate/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0037-sudoku-solver](https://github.com/PrashantAmate/Leetcode/tree/master/0037-sudoku-solver) |
 | [0141-linked-list-cycle](https://github.com/PrashantAmate/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/PrashantAmate/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
@@ -108,6 +109,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/PrashantAmate/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/PrashantAmate/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/PrashantAmate/Leetcode/tree/master/0035-search-insert-position) |
+| [0037-sudoku-solver](https://github.com/PrashantAmate/Leetcode/tree/master/0037-sudoku-solver) |
 | [0042-trapping-rain-water](https://github.com/PrashantAmate/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0059-spiral-matrix-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0074-search-a-2d-matrix](https://github.com/PrashantAmate/Leetcode/tree/master/0074-search-a-2d-matrix) |
@@ -226,6 +228,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/PrashantAmate/Leetcode/tree/master/0037-sudoku-solver) |
 | [0059-spiral-matrix-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0074-search-a-2d-matrix](https://github.com/PrashantAmate/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/PrashantAmate/Leetcode/tree/master/0079-word-search) |
@@ -366,6 +369,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/PrashantAmate/Leetcode/tree/master/0022-generate-parentheses) |
+| [0037-sudoku-solver](https://github.com/PrashantAmate/Leetcode/tree/master/0037-sudoku-solver) |
 | [0078-subsets](https://github.com/PrashantAmate/Leetcode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/PrashantAmate/Leetcode/tree/master/0079-word-search) |
 ## Sliding Window
@@ -458,4 +462,12 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/PrashantAmate/Leetcode/tree/master/0022-generate-parentheses) |
+## Algorithm X
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/PrashantAmate/Leetcode/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/PrashantAmate/Leetcode/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
