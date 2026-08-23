@@ -163,6 +163,7 @@
 | [0101-symmetric-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0101-symmetric-tree) |
 | [0110-balanced-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0112-path-sum) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/PrashantAmate/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/PrashantAmate/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/PrashantAmate/Leetcode/tree/master/0199-binary-tree-right-side-view) |
@@ -222,6 +223,7 @@
 | [0070-climbing-stairs](https://github.com/PrashantAmate/Leetcode/tree/master/0070-climbing-stairs) |
 | [0119-pascals-triangle-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PrashantAmate/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/PrashantAmate/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/PrashantAmate/Leetcode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0322-coin-change](https://github.com/PrashantAmate/Leetcode/tree/master/0322-coin-change) |
@@ -433,6 +435,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/PrashantAmate/Leetcode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0110-balanced-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0112-path-sum) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/PrashantAmate/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/PrashantAmate/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/PrashantAmate/Leetcode/tree/master/0199-binary-tree-right-side-view) |
@@ -458,6 +461,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/PrashantAmate/Leetcode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0110-balanced-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0112-path-sum) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/PrashantAmate/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/PrashantAmate/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/PrashantAmate/Leetcode/tree/master/0199-binary-tree-right-side-view) |
@@ -523,6 +527,7 @@
 ## DP on Trees
 |  |
 | ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Lifting
 |  |
