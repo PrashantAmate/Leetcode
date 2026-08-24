@@ -47,6 +47,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/PrashantAmate/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/PrashantAmate/Leetcode/tree/master/0567-permutation-in-string) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/PrashantAmate/Leetcode/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Two Pointers
 |  |
 | ------- |
@@ -172,6 +173,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0543-diameter-of-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0543-diameter-of-binary-tree) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -199,6 +201,7 @@
 | [0414-third-maximum-number](https://github.com/PrashantAmate/Leetcode/tree/master/0414-third-maximum-number) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/PrashantAmate/Leetcode/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0658-find-k-closest-elements](https://github.com/PrashantAmate/Leetcode/tree/master/0658-find-k-closest-elements) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -445,6 +448,7 @@
 | [0226-invert-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0543-diameter-of-binary-tree) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -456,6 +460,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/PrashantAmate/Leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/PrashantAmate/Leetcode/tree/master/0322-coin-change) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -473,6 +478,7 @@
 | [0226-invert-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0543-diameter-of-binary-tree) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Brainteaser
 |  |
 | ------- |
