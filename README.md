@@ -41,6 +41,7 @@
 | [0290-word-pattern](https://github.com/PrashantAmate/Leetcode/tree/master/0290-word-pattern) |
 | [0299-bulls-and-cows](https://github.com/PrashantAmate/Leetcode/tree/master/0299-bulls-and-cows) |
 | [0349-intersection-of-two-arrays](https://github.com/PrashantAmate/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/PrashantAmate/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/PrashantAmate/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/PrashantAmate/Leetcode/tree/master/0496-next-greater-element-i) |
@@ -71,6 +72,7 @@
 | [0295-find-median-from-data-stream](https://github.com/PrashantAmate/Leetcode/tree/master/0295-find-median-from-data-stream) |
 | [0344-reverse-string](https://github.com/PrashantAmate/Leetcode/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/PrashantAmate/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0541-reverse-string-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/PrashantAmate/Leetcode/tree/master/0567-permutation-in-string) |
 | [0658-find-k-closest-elements](https://github.com/PrashantAmate/Leetcode/tree/master/0658-find-k-closest-elements) |
@@ -140,6 +142,7 @@
 | [0283-move-zeroes](https://github.com/PrashantAmate/Leetcode/tree/master/0283-move-zeroes) |
 | [0322-coin-change](https://github.com/PrashantAmate/Leetcode/tree/master/0322-coin-change) |
 | [0349-intersection-of-two-arrays](https://github.com/PrashantAmate/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/PrashantAmate/Leetcode/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/PrashantAmate/Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/PrashantAmate/Leetcode/tree/master/0496-next-greater-element-i) |
@@ -200,6 +203,7 @@
 | [0242-valid-anagram](https://github.com/PrashantAmate/Leetcode/tree/master/0242-valid-anagram) |
 | [0295-find-median-from-data-stream](https://github.com/PrashantAmate/Leetcode/tree/master/0295-find-median-from-data-stream) |
 | [0349-intersection-of-two-arrays](https://github.com/PrashantAmate/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/PrashantAmate/Leetcode/tree/master/0414-third-maximum-number) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/PrashantAmate/Leetcode/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0658-find-k-closest-elements](https://github.com/PrashantAmate/Leetcode/tree/master/0658-find-k-closest-elements) |
@@ -250,6 +254,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PrashantAmate/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0240-search-a-2d-matrix-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/PrashantAmate/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0658-find-k-closest-elements](https://github.com/PrashantAmate/Leetcode/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/PrashantAmate/Leetcode/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/PrashantAmate/Leetcode/tree/master/0875-koko-eating-bananas) |
