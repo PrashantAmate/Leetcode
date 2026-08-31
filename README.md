@@ -106,6 +106,7 @@
 | [0503-next-greater-element-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/PrashantAmate/Leetcode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/PrashantAmate/Leetcode/tree/master/0735-asteroid-collision) |
+| [0897-increasing-order-search-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0897-increasing-order-search-tree) |
 | [0901-online-stock-span](https://github.com/PrashantAmate/Leetcode/tree/master/0901-online-stock-span) |
 | [2487-remove-nodes-from-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/2487-remove-nodes-from-linked-list) |
 ## Array
@@ -180,6 +181,7 @@
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0543-diameter-of-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/PrashantAmate/Leetcode/tree/master/0547-number-of-provinces) |
+| [0897-increasing-order-search-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0897-increasing-order-search-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Doubly-Linked List
 |  |
@@ -462,6 +464,7 @@
 | [0226-invert-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0543-diameter-of-binary-tree) |
+| [0897-increasing-order-search-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0897-increasing-order-search-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Breadth-First Search
 |  |
@@ -495,6 +498,7 @@
 | [0226-invert-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0543-diameter-of-binary-tree) |
+| [0897-increasing-order-search-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0897-increasing-order-search-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Brainteaser
 |  |
@@ -578,4 +582,8 @@
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/PrashantAmate/Leetcode/tree/master/0547-number-of-provinces) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0897-increasing-order-search-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0897-increasing-order-search-tree) |
 <!---LeetCode Topics End-->
