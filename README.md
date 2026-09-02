@@ -49,6 +49,7 @@
 | [0567-permutation-in-string](https://github.com/PrashantAmate/Leetcode/tree/master/0567-permutation-in-string) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/PrashantAmate/Leetcode/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/PrashantAmate/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0792-number-of-matching-subsequences](https://github.com/PrashantAmate/Leetcode/tree/master/0792-number-of-matching-subsequences) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Two Pointers
 |  |
@@ -156,6 +157,7 @@
 | [0682-baseball-game](https://github.com/PrashantAmate/Leetcode/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/PrashantAmate/Leetcode/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/PrashantAmate/Leetcode/tree/master/0735-asteroid-collision) |
+| [0792-number-of-matching-subsequences](https://github.com/PrashantAmate/Leetcode/tree/master/0792-number-of-matching-subsequences) |
 | [0875-koko-eating-bananas](https://github.com/PrashantAmate/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [0908-smallest-range-i](https://github.com/PrashantAmate/Leetcode/tree/master/0908-smallest-range-i) |
 | [1046-last-stone-weight](https://github.com/PrashantAmate/Leetcode/tree/master/1046-last-stone-weight) |
@@ -215,6 +217,7 @@
 | [0414-third-maximum-number](https://github.com/PrashantAmate/Leetcode/tree/master/0414-third-maximum-number) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/PrashantAmate/Leetcode/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0658-find-k-closest-elements](https://github.com/PrashantAmate/Leetcode/tree/master/0658-find-k-closest-elements) |
+| [0792-number-of-matching-subsequences](https://github.com/PrashantAmate/Leetcode/tree/master/0792-number-of-matching-subsequences) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Divide and Conquer
 |  |
@@ -246,6 +249,7 @@
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/PrashantAmate/Leetcode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0322-coin-change](https://github.com/PrashantAmate/Leetcode/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/PrashantAmate/Leetcode/tree/master/0509-fibonacci-number) |
+| [0792-number-of-matching-subsequences](https://github.com/PrashantAmate/Leetcode/tree/master/0792-number-of-matching-subsequences) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -265,6 +269,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0658-find-k-closest-elements](https://github.com/PrashantAmate/Leetcode/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/PrashantAmate/Leetcode/tree/master/0704-binary-search) |
+| [0792-number-of-matching-subsequences](https://github.com/PrashantAmate/Leetcode/tree/master/0792-number-of-matching-subsequences) |
 | [0875-koko-eating-bananas](https://github.com/PrashantAmate/Leetcode/tree/master/0875-koko-eating-bananas) |
 ## Matrix
 |  |
@@ -318,6 +323,7 @@
 | [0541-reverse-string-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/PrashantAmate/Leetcode/tree/master/0567-permutation-in-string) |
 | [0709-to-lower-case](https://github.com/PrashantAmate/Leetcode/tree/master/0709-to-lower-case) |
+| [0792-number-of-matching-subsequences](https://github.com/PrashantAmate/Leetcode/tree/master/0792-number-of-matching-subsequences) |
 | [1903-largest-odd-number-in-string](https://github.com/PrashantAmate/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 ## Greedy
 |  |
@@ -329,6 +335,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/PrashantAmate/Leetcode/tree/master/0014-longest-common-prefix) |
+| [0792-number-of-matching-subsequences](https://github.com/PrashantAmate/Leetcode/tree/master/0792-number-of-matching-subsequences) |
 ## Simulation
 |  |
 | ------- |
