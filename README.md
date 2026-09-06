@@ -252,6 +252,7 @@
 | [0042-trapping-rain-water](https://github.com/PrashantAmate/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0062-unique-paths](https://github.com/PrashantAmate/Leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/PrashantAmate/Leetcode/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/PrashantAmate/Leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0115-distinct-subsequences](https://github.com/PrashantAmate/Leetcode/tree/master/0115-distinct-subsequences) |
 | [0119-pascals-triangle-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PrashantAmate/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -305,6 +306,7 @@
 | [0067-add-binary](https://github.com/PrashantAmate/Leetcode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/PrashantAmate/Leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/PrashantAmate/Leetcode/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/PrashantAmate/Leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0202-happy-number](https://github.com/PrashantAmate/Leetcode/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/PrashantAmate/Leetcode/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/PrashantAmate/Leetcode/tree/master/0292-nim-game) |
@@ -478,6 +480,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/PrashantAmate/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/PrashantAmate/Leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0100-same-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/PrashantAmate/Leetcode/tree/master/0102-binary-tree-level-order-traversal) |
@@ -524,6 +527,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/PrashantAmate/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/PrashantAmate/Leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0100-same-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/PrashantAmate/Leetcode/tree/master/0102-binary-tree-level-order-traversal) |
@@ -631,6 +635,7 @@
 ## Binary Search Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/PrashantAmate/Leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/PrashantAmate/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0897-increasing-order-search-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0897-increasing-order-search-tree) |
 <!---LeetCode Topics End-->
