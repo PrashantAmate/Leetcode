@@ -251,6 +251,7 @@
 | [0042-trapping-rain-water](https://github.com/PrashantAmate/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0062-unique-paths](https://github.com/PrashantAmate/Leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/PrashantAmate/Leetcode/tree/master/0070-climbing-stairs) |
+| [0115-distinct-subsequences](https://github.com/PrashantAmate/Leetcode/tree/master/0115-distinct-subsequences) |
 | [0119-pascals-triangle-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PrashantAmate/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -325,6 +326,7 @@
 | [0065-valid-number](https://github.com/PrashantAmate/Leetcode/tree/master/0065-valid-number) |
 | [0067-add-binary](https://github.com/PrashantAmate/Leetcode/tree/master/0067-add-binary) |
 | [0079-word-search](https://github.com/PrashantAmate/Leetcode/tree/master/0079-word-search) |
+| [0115-distinct-subsequences](https://github.com/PrashantAmate/Leetcode/tree/master/0115-distinct-subsequences) |
 | [0131-palindrome-partitioning](https://github.com/PrashantAmate/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0205-isomorphic-strings](https://github.com/PrashantAmate/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/PrashantAmate/Leetcode/tree/master/0242-valid-anagram) |
