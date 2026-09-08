@@ -20,6 +20,7 @@
 | [0237-delete-node-in-a-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/0328-odd-even-linked-list) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0445-add-two-numbers-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/2487-remove-nodes-from-linked-list) |
@@ -108,6 +109,7 @@
 | [0232-implement-queue-using-stacks](https://github.com/PrashantAmate/Leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0402-remove-k-digits](https://github.com/PrashantAmate/Leetcode/tree/master/0402-remove-k-digits) |
+| [0445-add-two-numbers-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0496-next-greater-element-i](https://github.com/PrashantAmate/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/PrashantAmate/Leetcode/tree/master/0682-baseball-game) |
@@ -320,6 +322,7 @@
 | [0202-happy-number](https://github.com/PrashantAmate/Leetcode/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/PrashantAmate/Leetcode/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/PrashantAmate/Leetcode/tree/master/0292-nim-game) |
+| [0445-add-two-numbers-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0509-fibonacci-number](https://github.com/PrashantAmate/Leetcode/tree/master/0509-fibonacci-number) |
 | [0908-smallest-range-i](https://github.com/PrashantAmate/Leetcode/tree/master/0908-smallest-range-i) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/PrashantAmate/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
