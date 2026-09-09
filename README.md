@@ -139,6 +139,7 @@
 | [0090-subsets-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0090-subsets-ii) |
 | [0119-pascals-triangle-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PrashantAmate/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0134-gas-station](https://github.com/PrashantAmate/Leetcode/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/PrashantAmate/Leetcode/tree/master/0136-single-number) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PrashantAmate/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -366,6 +367,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0134-gas-station](https://github.com/PrashantAmate/Leetcode/tree/master/0134-gas-station) |
 | [0402-remove-k-digits](https://github.com/PrashantAmate/Leetcode/tree/master/0402-remove-k-digits) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/PrashantAmate/Leetcode/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [1903-largest-odd-number-in-string](https://github.com/PrashantAmate/Leetcode/tree/master/1903-largest-odd-number-in-string) |
