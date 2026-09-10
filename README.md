@@ -130,6 +130,7 @@
 | [0037-sudoku-solver](https://github.com/PrashantAmate/Leetcode/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/PrashantAmate/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0055-jump-game](https://github.com/PrashantAmate/Leetcode/tree/master/0055-jump-game) |
 | [0059-spiral-matrix-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0074-search-a-2d-matrix](https://github.com/PrashantAmate/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/PrashantAmate/Leetcode/tree/master/0075-sort-colors) |
@@ -263,6 +264,7 @@
 | [0005-longest-palindromic-substring](https://github.com/PrashantAmate/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/PrashantAmate/Leetcode/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/PrashantAmate/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0055-jump-game](https://github.com/PrashantAmate/Leetcode/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/PrashantAmate/Leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/PrashantAmate/Leetcode/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/PrashantAmate/Leetcode/tree/master/0096-unique-binary-search-trees) |
@@ -368,6 +370,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/PrashantAmate/Leetcode/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/PrashantAmate/Leetcode/tree/master/0134-gas-station) |
 | [0402-remove-k-digits](https://github.com/PrashantAmate/Leetcode/tree/master/0402-remove-k-digits) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/PrashantAmate/Leetcode/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
