@@ -171,6 +171,7 @@
 | [0704-binary-search](https://github.com/PrashantAmate/Leetcode/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/PrashantAmate/Leetcode/tree/master/0735-asteroid-collision) |
 | [0792-number-of-matching-subsequences](https://github.com/PrashantAmate/Leetcode/tree/master/0792-number-of-matching-subsequences) |
+| [0835-image-overlap](https://github.com/PrashantAmate/Leetcode/tree/master/0835-image-overlap) |
 | [0875-koko-eating-bananas](https://github.com/PrashantAmate/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [0908-smallest-range-i](https://github.com/PrashantAmate/Leetcode/tree/master/0908-smallest-range-i) |
 | [1046-last-stone-weight](https://github.com/PrashantAmate/Leetcode/tree/master/1046-last-stone-weight) |
@@ -324,6 +325,7 @@
 | [0079-word-search](https://github.com/PrashantAmate/Leetcode/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/PrashantAmate/Leetcode/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0835-image-overlap](https://github.com/PrashantAmate/Leetcode/tree/master/0835-image-overlap) |
 | [1260-shift-2d-grid](https://github.com/PrashantAmate/Leetcode/tree/master/1260-shift-2d-grid) |
 ## Math
 |  |
