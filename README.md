@@ -288,12 +288,14 @@
 | [0509-fibonacci-number](https://github.com/PrashantAmate/Leetcode/tree/master/0509-fibonacci-number) |
 | [0792-number-of-matching-subsequences](https://github.com/PrashantAmate/Leetcode/tree/master/0792-number-of-matching-subsequences) |
 | [0940-distinct-subsequences-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0940-distinct-subsequences-ii) |
+| [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/PrashantAmate/Leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/PrashantAmate/Leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3699-number-of-zigzag-arrays-i](https://github.com/PrashantAmate/Leetcode/tree/master/3699-number-of-zigzag-arrays-i) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/PrashantAmate/Leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/PrashantAmate/Leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/PrashantAmate/Leetcode/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3699-number-of-zigzag-arrays-i](https://github.com/PrashantAmate/Leetcode/tree/master/3699-number-of-zigzag-arrays-i) |
 | [3903-smallest-stable-index-i](https://github.com/PrashantAmate/Leetcode/tree/master/3903-smallest-stable-index-i) |
@@ -345,6 +347,7 @@
 | [0509-fibonacci-number](https://github.com/PrashantAmate/Leetcode/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/PrashantAmate/Leetcode/tree/master/0836-rectangle-overlap) |
 | [0908-smallest-range-i](https://github.com/PrashantAmate/Leetcode/tree/master/0908-smallest-range-i) |
+| [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/PrashantAmate/Leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/PrashantAmate/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1903-largest-odd-number-in-string](https://github.com/PrashantAmate/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/PrashantAmate/Leetcode/tree/master/3432-count-partitions-with-even-sum-difference) |
@@ -645,6 +648,7 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/PrashantAmate/Leetcode/tree/master/0062-unique-paths) |
+| [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/PrashantAmate/Leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 ## Bracket Sequences
 |  |
 | ------- |
