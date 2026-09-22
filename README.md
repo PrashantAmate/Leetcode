@@ -160,6 +160,7 @@
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/PrashantAmate/Leetcode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/PrashantAmate/Leetcode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/PrashantAmate/Leetcode/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/PrashantAmate/Leetcode/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/PrashantAmate/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/PrashantAmate/Leetcode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0229-majority-element-ii) |
@@ -365,6 +366,7 @@
 | [0070-climbing-stairs](https://github.com/PrashantAmate/Leetcode/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/PrashantAmate/Leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0202-happy-number](https://github.com/PrashantAmate/Leetcode/tree/master/0202-happy-number) |
+| [0204-count-primes](https://github.com/PrashantAmate/Leetcode/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/PrashantAmate/Leetcode/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/PrashantAmate/Leetcode/tree/master/0292-nim-game) |
 | [0445-add-two-numbers-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0445-add-two-numbers-ii) |
@@ -737,6 +739,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/PrashantAmate/Leetcode/tree/master/0204-count-primes) |
 | [3483-unique-3-digit-even-numbers](https://github.com/PrashantAmate/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 ## Geometry
 |  |
@@ -747,4 +750,20 @@
 |  |
 | ------- |
 | [3525-find-x-value-of-array-ii](https://github.com/PrashantAmate/Leetcode/tree/master/3525-find-x-value-of-array-ii) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/PrashantAmate/Leetcode/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/PrashantAmate/Leetcode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/PrashantAmate/Leetcode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/PrashantAmate/Leetcode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
