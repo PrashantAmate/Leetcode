@@ -185,6 +185,7 @@
 | [0463-island-perimeter](https://github.com/PrashantAmate/Leetcode/tree/master/0463-island-perimeter) |
 | [0475-heaters](https://github.com/PrashantAmate/Leetcode/tree/master/0475-heaters) |
 | [0485-max-consecutive-ones](https://github.com/PrashantAmate/Leetcode/tree/master/0485-max-consecutive-ones) |
+| [0494-target-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/PrashantAmate/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/PrashantAmate/Leetcode/tree/master/0560-subarray-sum-equals-k) |
@@ -328,6 +329,7 @@
 | [0198-house-robber](https://github.com/PrashantAmate/Leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/PrashantAmate/Leetcode/tree/master/0322-coin-change) |
+| [0494-target-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/PrashantAmate/Leetcode/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/PrashantAmate/Leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0792-number-of-matching-subsequences](https://github.com/PrashantAmate/Leetcode/tree/master/0792-number-of-matching-subsequences) |
@@ -568,6 +570,7 @@
 | [0113-path-sum-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0113-path-sum-ii) |
 | [0131-palindrome-partitioning](https://github.com/PrashantAmate/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0257-binary-tree-paths](https://github.com/PrashantAmate/Leetcode/tree/master/0257-binary-tree-paths) |
+| [0494-target-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0494-target-sum) |
 | [1096-brace-expansion-ii](https://github.com/PrashantAmate/Leetcode/tree/master/1096-brace-expansion-ii) |
 ## Sliding Window
 |  |
@@ -813,4 +816,12 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/PrashantAmate/Leetcode/tree/master/0204-count-primes) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
