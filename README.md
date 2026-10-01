@@ -234,6 +234,7 @@
 | [0200-number-of-islands](https://github.com/PrashantAmate/Leetcode/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/PrashantAmate/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/PrashantAmate/Leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/PrashantAmate/Leetcode/tree/master/0530-minimum-absolute-difference-in-bst) |
@@ -427,6 +428,7 @@
 | [0179-largest-number](https://github.com/PrashantAmate/Leetcode/tree/master/0179-largest-number) |
 | [0205-isomorphic-strings](https://github.com/PrashantAmate/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/PrashantAmate/Leetcode/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/PrashantAmate/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/PrashantAmate/Leetcode/tree/master/0290-word-pattern) |
 | [0299-bulls-and-cows](https://github.com/PrashantAmate/Leetcode/tree/master/0299-bulls-and-cows) |
 | [0344-reverse-string](https://github.com/PrashantAmate/Leetcode/tree/master/0344-reverse-string) |
@@ -562,6 +564,7 @@
 | [0090-subsets-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0113-path-sum-ii) |
 | [0131-palindrome-partitioning](https://github.com/PrashantAmate/Leetcode/tree/master/0131-palindrome-partitioning) |
+| [0257-binary-tree-paths](https://github.com/PrashantAmate/Leetcode/tree/master/0257-binary-tree-paths) |
 | [1096-brace-expansion-ii](https://github.com/PrashantAmate/Leetcode/tree/master/1096-brace-expansion-ii) |
 ## Sliding Window
 |  |
@@ -612,6 +615,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/PrashantAmate/Leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/PrashantAmate/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/PrashantAmate/Leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/PrashantAmate/Leetcode/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0543-diameter-of-binary-tree) |
@@ -668,6 +672,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/PrashantAmate/Leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/PrashantAmate/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/PrashantAmate/Leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/PrashantAmate/Leetcode/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0543-diameter-of-binary-tree) |
