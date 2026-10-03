@@ -148,6 +148,7 @@
 | [0039-combination-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/PrashantAmate/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0045-jump-game-ii) |
+| [0054-spiral-matrix](https://github.com/PrashantAmate/Leetcode/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/PrashantAmate/Leetcode/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/PrashantAmate/Leetcode/tree/master/0057-insert-interval) |
 | [0059-spiral-matrix-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0059-spiral-matrix-ii) |
@@ -379,6 +380,7 @@
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/PrashantAmate/Leetcode/tree/master/0037-sudoku-solver) |
+| [0054-spiral-matrix](https://github.com/PrashantAmate/Leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0064-minimum-path-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/PrashantAmate/Leetcode/tree/master/0074-search-a-2d-matrix) |
@@ -484,6 +486,7 @@
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/PrashantAmate/Leetcode/tree/master/0043-multiply-strings) |
+| [0054-spiral-matrix](https://github.com/PrashantAmate/Leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/PrashantAmate/Leetcode/tree/master/0067-add-binary) |
 | [0682-baseball-game](https://github.com/PrashantAmate/Leetcode/tree/master/0682-baseball-game) |
