@@ -124,6 +124,7 @@
 | [0445-add-two-numbers-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0496-next-greater-element-i](https://github.com/PrashantAmate/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0503-next-greater-element-ii) |
+| [0678-valid-parenthesis-string](https://github.com/PrashantAmate/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0682-baseball-game](https://github.com/PrashantAmate/Leetcode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/PrashantAmate/Leetcode/tree/master/0735-asteroid-collision) |
 | [0897-increasing-order-search-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0897-increasing-order-search-tree) |
@@ -338,6 +339,7 @@
 | [0322-coin-change](https://github.com/PrashantAmate/Leetcode/tree/master/0322-coin-change) |
 | [0494-target-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/PrashantAmate/Leetcode/tree/master/0509-fibonacci-number) |
+| [0678-valid-parenthesis-string](https://github.com/PrashantAmate/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0746-min-cost-climbing-stairs](https://github.com/PrashantAmate/Leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0792-number-of-matching-subsequences](https://github.com/PrashantAmate/Leetcode/tree/master/0792-number-of-matching-subsequences) |
 | [0940-distinct-subsequences-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0940-distinct-subsequences-ii) |
@@ -453,6 +455,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/PrashantAmate/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0541-reverse-string-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/PrashantAmate/Leetcode/tree/master/0567-permutation-in-string) |
+| [0678-valid-parenthesis-string](https://github.com/PrashantAmate/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0709-to-lower-case](https://github.com/PrashantAmate/Leetcode/tree/master/0709-to-lower-case) |
 | [0792-number-of-matching-subsequences](https://github.com/PrashantAmate/Leetcode/tree/master/0792-number-of-matching-subsequences) |
 | [0940-distinct-subsequences-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0940-distinct-subsequences-ii) |
@@ -475,6 +478,7 @@
 | [0179-largest-number](https://github.com/PrashantAmate/Leetcode/tree/master/0179-largest-number) |
 | [0402-remove-k-digits](https://github.com/PrashantAmate/Leetcode/tree/master/0402-remove-k-digits) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/PrashantAmate/Leetcode/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
+| [0678-valid-parenthesis-string](https://github.com/PrashantAmate/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/PrashantAmate/Leetcode/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1903-largest-odd-number-in-string](https://github.com/PrashantAmate/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 ## Trie
@@ -753,6 +757,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/PrashantAmate/Leetcode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/PrashantAmate/Leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0678-valid-parenthesis-string](https://github.com/PrashantAmate/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/PrashantAmate/Leetcode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/PrashantAmate/Leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/PrashantAmate/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
