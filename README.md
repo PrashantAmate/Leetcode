@@ -191,6 +191,7 @@
 | [0463-island-perimeter](https://github.com/PrashantAmate/Leetcode/tree/master/0463-island-perimeter) |
 | [0475-heaters](https://github.com/PrashantAmate/Leetcode/tree/master/0475-heaters) |
 | [0485-max-consecutive-ones](https://github.com/PrashantAmate/Leetcode/tree/master/0485-max-consecutive-ones) |
+| [0493-reverse-pairs](https://github.com/PrashantAmate/Leetcode/tree/master/0493-reverse-pairs) |
 | [0494-target-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/PrashantAmate/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0503-next-greater-element-ii) |
@@ -307,6 +308,7 @@
 | [0190-reverse-bits](https://github.com/PrashantAmate/Leetcode/tree/master/0190-reverse-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/PrashantAmate/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0493-reverse-pairs](https://github.com/PrashantAmate/Leetcode/tree/master/0493-reverse-pairs) |
 ## Counting
 |  |
 | ------- |
@@ -373,6 +375,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/PrashantAmate/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0475-heaters](https://github.com/PrashantAmate/Leetcode/tree/master/0475-heaters) |
+| [0493-reverse-pairs](https://github.com/PrashantAmate/Leetcode/tree/master/0493-reverse-pairs) |
 | [0658-find-k-closest-elements](https://github.com/PrashantAmate/Leetcode/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/PrashantAmate/Leetcode/tree/master/0704-binary-search) |
 | [0792-number-of-matching-subsequences](https://github.com/PrashantAmate/Leetcode/tree/master/0792-number-of-matching-subsequences) |
@@ -725,6 +728,7 @@
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/PrashantAmate/Leetcode/tree/master/0148-sort-list) |
+| [0493-reverse-pairs](https://github.com/PrashantAmate/Leetcode/tree/master/0493-reverse-pairs) |
 ## Data Stream
 |  |
 | ------- |
@@ -826,6 +830,7 @@
 ## Segment Tree
 |  |
 | ------- |
+| [0493-reverse-pairs](https://github.com/PrashantAmate/Leetcode/tree/master/0493-reverse-pairs) |
 | [3525-find-x-value-of-array-ii](https://github.com/PrashantAmate/Leetcode/tree/master/3525-find-x-value-of-array-ii) |
 ## Number Theory
 |  |
@@ -851,4 +856,16 @@
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0494-target-sum) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/PrashantAmate/Leetcode/tree/master/0493-reverse-pairs) |
+## Ordered Set
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/PrashantAmate/Leetcode/tree/master/0493-reverse-pairs) |
+## Treap
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/PrashantAmate/Leetcode/tree/master/0493-reverse-pairs) |
 <!---LeetCode Topics End-->
