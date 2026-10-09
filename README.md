@@ -191,6 +191,7 @@
 | [0239-sliding-window-maximum](https://github.com/PrashantAmate/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/PrashantAmate/Leetcode/tree/master/0283-move-zeroes) |
+| [0313-super-ugly-number](https://github.com/PrashantAmate/Leetcode/tree/master/0313-super-ugly-number) |
 | [0322-coin-change](https://github.com/PrashantAmate/Leetcode/tree/master/0322-coin-change) |
 | [0349-intersection-of-two-arrays](https://github.com/PrashantAmate/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -349,6 +350,7 @@
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/PrashantAmate/Leetcode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/PrashantAmate/Leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0213-house-robber-ii) |
+| [0313-super-ugly-number](https://github.com/PrashantAmate/Leetcode/tree/master/0313-super-ugly-number) |
 | [0322-coin-change](https://github.com/PrashantAmate/Leetcode/tree/master/0322-coin-change) |
 | [0494-target-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/PrashantAmate/Leetcode/tree/master/0509-fibonacci-number) |
@@ -423,6 +425,7 @@
 | [0204-count-primes](https://github.com/PrashantAmate/Leetcode/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/PrashantAmate/Leetcode/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/PrashantAmate/Leetcode/tree/master/0292-nim-game) |
+| [0313-super-ugly-number](https://github.com/PrashantAmate/Leetcode/tree/master/0313-super-ugly-number) |
 | [0445-add-two-numbers-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0509-fibonacci-number](https://github.com/PrashantAmate/Leetcode/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/PrashantAmate/Leetcode/tree/master/0836-rectangle-overlap) |
