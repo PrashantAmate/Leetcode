@@ -191,6 +191,7 @@
 | [0239-sliding-window-maximum](https://github.com/PrashantAmate/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/PrashantAmate/Leetcode/tree/master/0283-move-zeroes) |
+| [0307-range-sum-query-mutable](https://github.com/PrashantAmate/Leetcode/tree/master/0307-range-sum-query-mutable) |
 | [0313-super-ugly-number](https://github.com/PrashantAmate/Leetcode/tree/master/0313-super-ugly-number) |
 | [0322-coin-change](https://github.com/PrashantAmate/Leetcode/tree/master/0322-coin-change) |
 | [0349-intersection-of-two-arrays](https://github.com/PrashantAmate/Leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -319,6 +320,7 @@
 | [0190-reverse-bits](https://github.com/PrashantAmate/Leetcode/tree/master/0190-reverse-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/PrashantAmate/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0307-range-sum-query-mutable](https://github.com/PrashantAmate/Leetcode/tree/master/0307-range-sum-query-mutable) |
 | [0493-reverse-pairs](https://github.com/PrashantAmate/Leetcode/tree/master/0493-reverse-pairs) |
 ## Counting
 |  |
@@ -645,6 +647,7 @@
 | [0225-implement-stack-using-queues](https://github.com/PrashantAmate/Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/PrashantAmate/Leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0295-find-median-from-data-stream](https://github.com/PrashantAmate/Leetcode/tree/master/0295-find-median-from-data-stream) |
+| [0307-range-sum-query-mutable](https://github.com/PrashantAmate/Leetcode/tree/master/0307-range-sum-query-mutable) |
 | [0901-online-stock-span](https://github.com/PrashantAmate/Leetcode/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/PrashantAmate/Leetcode/tree/master/0933-number-of-recent-calls) |
 ## Tree
@@ -856,6 +859,7 @@
 ## Segment Tree
 |  |
 | ------- |
+| [0307-range-sum-query-mutable](https://github.com/PrashantAmate/Leetcode/tree/master/0307-range-sum-query-mutable) |
 | [0493-reverse-pairs](https://github.com/PrashantAmate/Leetcode/tree/master/0493-reverse-pairs) |
 | [3525-find-x-value-of-array-ii](https://github.com/PrashantAmate/Leetcode/tree/master/3525-find-x-value-of-array-ii) |
 ## Number Theory
@@ -885,6 +889,7 @@
 ## Binary Indexed Tree
 |  |
 | ------- |
+| [0307-range-sum-query-mutable](https://github.com/PrashantAmate/Leetcode/tree/master/0307-range-sum-query-mutable) |
 | [0493-reverse-pairs](https://github.com/PrashantAmate/Leetcode/tree/master/0493-reverse-pairs) |
 ## Ordered Set
 |  |
@@ -894,4 +899,8 @@
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/PrashantAmate/Leetcode/tree/master/0493-reverse-pairs) |
+## Sqrt Decomposition
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/PrashantAmate/Leetcode/tree/master/0307-range-sum-query-mutable) |
 <!---LeetCode Topics End-->
