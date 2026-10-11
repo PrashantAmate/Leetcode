@@ -225,6 +225,7 @@
 | [2073-time-needed-to-buy-tickets](https://github.com/PrashantAmate/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/PrashantAmate/Leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2418-sort-the-people](https://github.com/PrashantAmate/Leetcode/tree/master/2418-sort-the-people) |
+| [2778-sum-of-squares-of-special-elements](https://github.com/PrashantAmate/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/PrashantAmate/Leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/PrashantAmate/Leetcode/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3483-unique-3-digit-even-numbers](https://github.com/PrashantAmate/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
@@ -850,6 +851,7 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/PrashantAmate/Leetcode/tree/master/0204-count-primes) |
+| [2778-sum-of-squares-of-special-elements](https://github.com/PrashantAmate/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3483-unique-3-digit-even-numbers](https://github.com/PrashantAmate/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 ## Geometry
 |  |
