@@ -346,6 +346,7 @@
 | [0062-unique-paths](https://github.com/PrashantAmate/Leetcode/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/PrashantAmate/Leetcode/tree/master/0070-climbing-stairs) |
+| [0095-unique-binary-search-trees-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/PrashantAmate/Leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0097-interleaving-string](https://github.com/PrashantAmate/Leetcode/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/PrashantAmate/Leetcode/tree/master/0115-distinct-subsequences) |
@@ -621,6 +622,7 @@
 | [0078-subsets](https://github.com/PrashantAmate/Leetcode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/PrashantAmate/Leetcode/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0090-subsets-ii) |
+| [0095-unique-binary-search-trees-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0095-unique-binary-search-trees-ii) |
 | [0113-path-sum-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0113-path-sum-ii) |
 | [0131-palindrome-partitioning](https://github.com/PrashantAmate/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0257-binary-tree-paths](https://github.com/PrashantAmate/Leetcode/tree/master/0257-binary-tree-paths) |
@@ -661,6 +663,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/PrashantAmate/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0095-unique-binary-search-trees-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/PrashantAmate/Leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0100-same-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0101-symmetric-tree) |
@@ -721,6 +724,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/PrashantAmate/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0095-unique-binary-search-trees-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/PrashantAmate/Leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0100-same-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0101-symmetric-tree) |
@@ -849,6 +853,7 @@
 ## Binary Search Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/PrashantAmate/Leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/PrashantAmate/Leetcode/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/PrashantAmate/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
