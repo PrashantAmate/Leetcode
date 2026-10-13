@@ -216,6 +216,7 @@
 | [0835-image-overlap](https://github.com/PrashantAmate/Leetcode/tree/master/0835-image-overlap) |
 | [0875-koko-eating-bananas](https://github.com/PrashantAmate/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [0908-smallest-range-i](https://github.com/PrashantAmate/Leetcode/tree/master/0908-smallest-range-i) |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/PrashantAmate/Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1020-number-of-enclaves](https://github.com/PrashantAmate/Leetcode/tree/master/1020-number-of-enclaves) |
 | [1046-last-stone-weight](https://github.com/PrashantAmate/Leetcode/tree/master/1046-last-stone-weight) |
 | [1254-number-of-closed-islands](https://github.com/PrashantAmate/Leetcode/tree/master/1254-number-of-closed-islands) |
@@ -403,6 +404,7 @@
 | [0704-binary-search](https://github.com/PrashantAmate/Leetcode/tree/master/0704-binary-search) |
 | [0792-number-of-matching-subsequences](https://github.com/PrashantAmate/Leetcode/tree/master/0792-number-of-matching-subsequences) |
 | [0875-koko-eating-bananas](https://github.com/PrashantAmate/Leetcode/tree/master/0875-koko-eating-bananas) |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/PrashantAmate/Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/PrashantAmate/Leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/PrashantAmate/Leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/PrashantAmate/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
