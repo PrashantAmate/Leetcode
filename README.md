@@ -92,6 +92,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/PrashantAmate/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0475-heaters](https://github.com/PrashantAmate/Leetcode/tree/master/0475-heaters) |
+| [0481-magical-string](https://github.com/PrashantAmate/Leetcode/tree/master/0481-magical-string) |
 | [0541-reverse-string-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/PrashantAmate/Leetcode/tree/master/0567-permutation-in-string) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/PrashantAmate/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -498,6 +499,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/PrashantAmate/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0402-remove-k-digits](https://github.com/PrashantAmate/Leetcode/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/PrashantAmate/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
+| [0481-magical-string](https://github.com/PrashantAmate/Leetcode/tree/master/0481-magical-string) |
 | [0541-reverse-string-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/PrashantAmate/Leetcode/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/PrashantAmate/Leetcode/tree/master/0678-valid-parenthesis-string) |
