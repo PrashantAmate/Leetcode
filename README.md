@@ -207,6 +207,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0410-split-array-largest-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0414-third-maximum-number](https://github.com/PrashantAmate/Leetcode/tree/master/0414-third-maximum-number) |
+| [0435-non-overlapping-intervals](https://github.com/PrashantAmate/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0463-island-perimeter](https://github.com/PrashantAmate/Leetcode/tree/master/0463-island-perimeter) |
 | [0475-heaters](https://github.com/PrashantAmate/Leetcode/tree/master/0475-heaters) |
 | [0485-max-consecutive-ones](https://github.com/PrashantAmate/Leetcode/tree/master/0485-max-consecutive-ones) |
@@ -324,6 +325,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/PrashantAmate/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/PrashantAmate/Leetcode/tree/master/0414-third-maximum-number) |
+| [0435-non-overlapping-intervals](https://github.com/PrashantAmate/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0475-heaters](https://github.com/PrashantAmate/Leetcode/tree/master/0475-heaters) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/PrashantAmate/Leetcode/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0658-find-k-closest-elements](https://github.com/PrashantAmate/Leetcode/tree/master/0658-find-k-closest-elements) |
@@ -386,6 +388,7 @@
 | [0322-coin-change](https://github.com/PrashantAmate/Leetcode/tree/master/0322-coin-change) |
 | [0392-is-subsequence](https://github.com/PrashantAmate/Leetcode/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0410-split-array-largest-sum) |
+| [0435-non-overlapping-intervals](https://github.com/PrashantAmate/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0494-target-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/PrashantAmate/Leetcode/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/PrashantAmate/Leetcode/tree/master/0678-valid-parenthesis-string) |
@@ -552,6 +555,7 @@
 | [0179-largest-number](https://github.com/PrashantAmate/Leetcode/tree/master/0179-largest-number) |
 | [0402-remove-k-digits](https://github.com/PrashantAmate/Leetcode/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0410-split-array-largest-sum) |
+| [0435-non-overlapping-intervals](https://github.com/PrashantAmate/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/PrashantAmate/Leetcode/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0678-valid-parenthesis-string](https://github.com/PrashantAmate/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/PrashantAmate/Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
