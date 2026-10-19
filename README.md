@@ -90,6 +90,7 @@
 | [0202-happy-number](https://github.com/PrashantAmate/Leetcode/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/PrashantAmate/Leetcode/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/PrashantAmate/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0295-find-median-from-data-stream](https://github.com/PrashantAmate/Leetcode/tree/master/0295-find-median-from-data-stream) |
 | [0344-reverse-string](https://github.com/PrashantAmate/Leetcode/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/PrashantAmate/Leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -199,6 +200,7 @@
 | [0239-sliding-window-maximum](https://github.com/PrashantAmate/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/PrashantAmate/Leetcode/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/PrashantAmate/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0289-game-of-life](https://github.com/PrashantAmate/Leetcode/tree/master/0289-game-of-life) |
 | [0307-range-sum-query-mutable](https://github.com/PrashantAmate/Leetcode/tree/master/0307-range-sum-query-mutable) |
 | [0313-super-ugly-number](https://github.com/PrashantAmate/Leetcode/tree/master/0313-super-ugly-number) |
@@ -306,6 +308,7 @@
 | [0090-subsets-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/PrashantAmate/Leetcode/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/PrashantAmate/Leetcode/tree/master/0190-reverse-bits) |
+| [0287-find-the-duplicate-number](https://github.com/PrashantAmate/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/PrashantAmate/Leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/PrashantAmate/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Sorting
@@ -422,6 +425,7 @@
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PrashantAmate/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0240-search-a-2d-matrix-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0287-find-the-duplicate-number](https://github.com/PrashantAmate/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/PrashantAmate/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0410-split-array-largest-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0410-split-array-largest-sum) |
@@ -980,4 +984,12 @@
 |  |
 | ------- |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/PrashantAmate/Leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/PrashantAmate/Leetcode/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/PrashantAmate/Leetcode/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
