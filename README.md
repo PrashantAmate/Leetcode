@@ -32,6 +32,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/PrashantAmate/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/PrashantAmate/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0037-sudoku-solver](https://github.com/PrashantAmate/Leetcode/tree/master/0037-sudoku-solver) |
+| [0049-group-anagrams](https://github.com/PrashantAmate/Leetcode/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/PrashantAmate/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/PrashantAmate/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0142-linked-list-cycle-ii) |
@@ -164,6 +165,7 @@
 | [0042-trapping-rain-water](https://github.com/PrashantAmate/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/PrashantAmate/Leetcode/tree/master/0046-permutations) |
+| [0049-group-anagrams](https://github.com/PrashantAmate/Leetcode/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/PrashantAmate/Leetcode/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/PrashantAmate/Leetcode/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/PrashantAmate/Leetcode/tree/master/0057-insert-interval) |
@@ -316,6 +318,7 @@
 |  |
 | ------- |
 | [0018-4sum](https://github.com/PrashantAmate/Leetcode/tree/master/0018-4sum) |
+| [0049-group-anagrams](https://github.com/PrashantAmate/Leetcode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/PrashantAmate/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/PrashantAmate/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/PrashantAmate/Leetcode/tree/master/0148-sort-list) |
@@ -510,6 +513,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PrashantAmate/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/PrashantAmate/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/PrashantAmate/Leetcode/tree/master/0043-multiply-strings) |
+| [0049-group-anagrams](https://github.com/PrashantAmate/Leetcode/tree/master/0049-group-anagrams) |
 | [0065-valid-number](https://github.com/PrashantAmate/Leetcode/tree/master/0065-valid-number) |
 | [0067-add-binary](https://github.com/PrashantAmate/Leetcode/tree/master/0067-add-binary) |
 | [0079-word-search](https://github.com/PrashantAmate/Leetcode/tree/master/0079-word-search) |
