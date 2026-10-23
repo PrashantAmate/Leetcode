@@ -22,6 +22,7 @@
 | [0328-odd-even-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/0328-odd-even-linked-list) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0445-add-two-numbers-ii) |
+| [0705-design-hashset](https://github.com/PrashantAmate/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/PrashantAmate/Leetcode/tree/master/0706-design-hashmap) |
 | [0876-middle-of-the-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
@@ -56,6 +57,7 @@
 | [0567-permutation-in-string](https://github.com/PrashantAmate/Leetcode/tree/master/0567-permutation-in-string) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/PrashantAmate/Leetcode/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/PrashantAmate/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0705-design-hashset](https://github.com/PrashantAmate/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/PrashantAmate/Leetcode/tree/master/0706-design-hashmap) |
 | [0720-longest-word-in-dictionary](https://github.com/PrashantAmate/Leetcode/tree/master/0720-longest-word-in-dictionary) |
 | [0792-number-of-matching-subsequences](https://github.com/PrashantAmate/Leetcode/tree/master/0792-number-of-matching-subsequences) |
@@ -229,6 +231,7 @@
 | [0658-find-k-closest-elements](https://github.com/PrashantAmate/Leetcode/tree/master/0658-find-k-closest-elements) |
 | [0682-baseball-game](https://github.com/PrashantAmate/Leetcode/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/PrashantAmate/Leetcode/tree/master/0704-binary-search) |
+| [0705-design-hashset](https://github.com/PrashantAmate/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/PrashantAmate/Leetcode/tree/master/0706-design-hashmap) |
 | [0720-longest-word-in-dictionary](https://github.com/PrashantAmate/Leetcode/tree/master/0720-longest-word-in-dictionary) |
 | [0735-asteroid-collision](https://github.com/PrashantAmate/Leetcode/tree/master/0735-asteroid-collision) |
@@ -732,6 +735,7 @@
 | [0232-implement-queue-using-stacks](https://github.com/PrashantAmate/Leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0295-find-median-from-data-stream](https://github.com/PrashantAmate/Leetcode/tree/master/0295-find-median-from-data-stream) |
 | [0307-range-sum-query-mutable](https://github.com/PrashantAmate/Leetcode/tree/master/0307-range-sum-query-mutable) |
+| [0705-design-hashset](https://github.com/PrashantAmate/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/PrashantAmate/Leetcode/tree/master/0706-design-hashmap) |
 | [0901-online-stock-span](https://github.com/PrashantAmate/Leetcode/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/PrashantAmate/Leetcode/tree/master/0933-number-of-recent-calls) |
@@ -1023,5 +1027,6 @@
 ## Hash Function
 |  |
 | ------- |
+| [0705-design-hashset](https://github.com/PrashantAmate/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/PrashantAmate/Leetcode/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
