@@ -24,6 +24,7 @@
 | [0445-add-two-numbers-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0705-design-hashset](https://github.com/PrashantAmate/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/PrashantAmate/Leetcode/tree/master/0706-design-hashmap) |
+| [0707-design-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/2487-remove-nodes-from-linked-list) |
@@ -765,6 +766,7 @@
 | [0307-range-sum-query-mutable](https://github.com/PrashantAmate/Leetcode/tree/master/0307-range-sum-query-mutable) |
 | [0705-design-hashset](https://github.com/PrashantAmate/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/PrashantAmate/Leetcode/tree/master/0706-design-hashmap) |
+| [0707-design-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/0707-design-linked-list) |
 | [0901-online-stock-span](https://github.com/PrashantAmate/Leetcode/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/PrashantAmate/Leetcode/tree/master/0933-number-of-recent-calls) |
 ## Tree
