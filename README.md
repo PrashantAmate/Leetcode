@@ -26,6 +26,7 @@
 | [0705-design-hashset](https://github.com/PrashantAmate/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/PrashantAmate/Leetcode/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/0707-design-linked-list) |
+| [0817-linked-list-components](https://github.com/PrashantAmate/Leetcode/tree/master/0817-linked-list-components) |
 | [0876-middle-of-the-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/2487-remove-nodes-from-linked-list) |
@@ -64,6 +65,7 @@
 | [0706-design-hashmap](https://github.com/PrashantAmate/Leetcode/tree/master/0706-design-hashmap) |
 | [0720-longest-word-in-dictionary](https://github.com/PrashantAmate/Leetcode/tree/master/0720-longest-word-in-dictionary) |
 | [0792-number-of-matching-subsequences](https://github.com/PrashantAmate/Leetcode/tree/master/0792-number-of-matching-subsequences) |
+| [0817-linked-list-components](https://github.com/PrashantAmate/Leetcode/tree/master/0817-linked-list-components) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1096-brace-expansion-ii](https://github.com/PrashantAmate/Leetcode/tree/master/1096-brace-expansion-ii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/PrashantAmate/Leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -245,6 +247,7 @@
 | [0735-asteroid-collision](https://github.com/PrashantAmate/Leetcode/tree/master/0735-asteroid-collision) |
 | [0746-min-cost-climbing-stairs](https://github.com/PrashantAmate/Leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0792-number-of-matching-subsequences](https://github.com/PrashantAmate/Leetcode/tree/master/0792-number-of-matching-subsequences) |
+| [0817-linked-list-components](https://github.com/PrashantAmate/Leetcode/tree/master/0817-linked-list-components) |
 | [0835-image-overlap](https://github.com/PrashantAmate/Leetcode/tree/master/0835-image-overlap) |
 | [0875-koko-eating-bananas](https://github.com/PrashantAmate/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [0908-smallest-range-i](https://github.com/PrashantAmate/Leetcode/tree/master/0908-smallest-range-i) |
