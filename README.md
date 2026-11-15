@@ -48,6 +48,7 @@
 | [0141-linked-list-cycle](https://github.com/PrashantAmate/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/PrashantAmate/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0166-fraction-to-recurring-decimal](https://github.com/PrashantAmate/Leetcode/tree/master/0166-fraction-to-recurring-decimal) |
 | [0169-majority-element](https://github.com/PrashantAmate/Leetcode/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/PrashantAmate/Leetcode/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/PrashantAmate/Leetcode/tree/master/0205-isomorphic-strings) |
@@ -561,6 +562,7 @@
 | [0069-sqrtx](https://github.com/PrashantAmate/Leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/PrashantAmate/Leetcode/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/PrashantAmate/Leetcode/tree/master/0096-unique-binary-search-trees) |
+| [0166-fraction-to-recurring-decimal](https://github.com/PrashantAmate/Leetcode/tree/master/0166-fraction-to-recurring-decimal) |
 | [0171-excel-sheet-column-number](https://github.com/PrashantAmate/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0172-factorial-trailing-zeroes](https://github.com/PrashantAmate/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0202-happy-number](https://github.com/PrashantAmate/Leetcode/tree/master/0202-happy-number) |
@@ -617,6 +619,7 @@
 | [0115-distinct-subsequences](https://github.com/PrashantAmate/Leetcode/tree/master/0115-distinct-subsequences) |
 | [0131-palindrome-partitioning](https://github.com/PrashantAmate/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/PrashantAmate/Leetcode/tree/master/0139-word-break) |
+| [0166-fraction-to-recurring-decimal](https://github.com/PrashantAmate/Leetcode/tree/master/0166-fraction-to-recurring-decimal) |
 | [0171-excel-sheet-column-number](https://github.com/PrashantAmate/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0179-largest-number](https://github.com/PrashantAmate/Leetcode/tree/master/0179-largest-number) |
 | [0205-isomorphic-strings](https://github.com/PrashantAmate/Leetcode/tree/master/0205-isomorphic-strings) |
