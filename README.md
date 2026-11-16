@@ -465,6 +465,7 @@
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/PrashantAmate/Leetcode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/PrashantAmate/Leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0213-house-robber-ii) |
+| [0279-perfect-squares](https://github.com/PrashantAmate/Leetcode/tree/master/0279-perfect-squares) |
 | [0313-super-ugly-number](https://github.com/PrashantAmate/Leetcode/tree/master/0313-super-ugly-number) |
 | [0322-coin-change](https://github.com/PrashantAmate/Leetcode/tree/master/0322-coin-change) |
 | [0392-is-subsequence](https://github.com/PrashantAmate/Leetcode/tree/master/0392-is-subsequence) |
@@ -568,6 +569,7 @@
 | [0202-happy-number](https://github.com/PrashantAmate/Leetcode/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/PrashantAmate/Leetcode/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/PrashantAmate/Leetcode/tree/master/0263-ugly-number) |
+| [0279-perfect-squares](https://github.com/PrashantAmate/Leetcode/tree/master/0279-perfect-squares) |
 | [0292-nim-game](https://github.com/PrashantAmate/Leetcode/tree/master/0292-nim-game) |
 | [0313-super-ugly-number](https://github.com/PrashantAmate/Leetcode/tree/master/0313-super-ugly-number) |
 | [0326-power-of-three](https://github.com/PrashantAmate/Leetcode/tree/master/0326-power-of-three) |
@@ -891,6 +893,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/PrashantAmate/Leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/PrashantAmate/Leetcode/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0226-invert-binary-tree) |
+| [0279-perfect-squares](https://github.com/PrashantAmate/Leetcode/tree/master/0279-perfect-squares) |
 | [0301-remove-invalid-parentheses](https://github.com/PrashantAmate/Leetcode/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/PrashantAmate/Leetcode/tree/master/0322-coin-change) |
 | [0404-sum-of-left-leaves](https://github.com/PrashantAmate/Leetcode/tree/master/0404-sum-of-left-leaves) |
@@ -1102,6 +1105,7 @@
 ## Knapsack Problem
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/PrashantAmate/Leetcode/tree/master/0279-perfect-squares) |
 | [0494-target-sum](https://github.com/PrashantAmate/Leetcode/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
@@ -1157,4 +1161,8 @@
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/PrashantAmate/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/PrashantAmate/Leetcode/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
