@@ -665,6 +665,7 @@
 | [1544-make-the-string-great](https://github.com/PrashantAmate/Leetcode/tree/master/1544-make-the-string-great) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/PrashantAmate/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1903-largest-odd-number-in-string](https://github.com/PrashantAmate/Leetcode/tree/master/1903-largest-odd-number-in-string) |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/PrashantAmate/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2418-sort-the-people](https://github.com/PrashantAmate/Leetcode/tree/master/2418-sort-the-people) |
 | [3498-reverse-degree-of-a-string](https://github.com/PrashantAmate/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/PrashantAmate/Leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
