@@ -83,6 +83,7 @@
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/PrashantAmate/Leetcode/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3483-unique-3-digit-even-numbers](https://github.com/PrashantAmate/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/PrashantAmate/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
+| [3934-smallest-unique-subarray](https://github.com/PrashantAmate/Leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Two Pointers
 |  |
 | ------- |
@@ -322,6 +323,7 @@
 | [3886-sum-of-sortable-integers](https://github.com/PrashantAmate/Leetcode/tree/master/3886-sum-of-sortable-integers) |
 | [3903-smallest-stable-index-i](https://github.com/PrashantAmate/Leetcode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/PrashantAmate/Leetcode/tree/master/3904-smallest-stable-index-ii) |
+| [3934-smallest-unique-subarray](https://github.com/PrashantAmate/Leetcode/tree/master/3934-smallest-unique-subarray) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/PrashantAmate/Leetcode/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Depth-First Search
 |  |
@@ -539,6 +541,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/PrashantAmate/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/PrashantAmate/Leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/PrashantAmate/Leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3934-smallest-unique-subarray](https://github.com/PrashantAmate/Leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Matrix
 |  |
 | ------- |
@@ -1169,6 +1172,7 @@
 | ------- |
 | [0705-design-hashset](https://github.com/PrashantAmate/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/PrashantAmate/Leetcode/tree/master/0706-design-hashmap) |
+| [3934-smallest-unique-subarray](https://github.com/PrashantAmate/Leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Shortest Path
 |  |
 | ------- |
@@ -1181,4 +1185,12 @@
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/PrashantAmate/Leetcode/tree/master/0279-perfect-squares) |
+## Rolling Hash
+|  |
+| ------- |
+| [3934-smallest-unique-subarray](https://github.com/PrashantAmate/Leetcode/tree/master/3934-smallest-unique-subarray) |
+## Suffix Array
+|  |
+| ------- |
+| [3934-smallest-unique-subarray](https://github.com/PrashantAmate/Leetcode/tree/master/3934-smallest-unique-subarray) |
 <!---LeetCode Topics End-->
