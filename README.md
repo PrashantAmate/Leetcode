@@ -129,6 +129,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/PrashantAmate/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [3884-first-matching-character-from-both-ends](https://github.com/PrashantAmate/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Recursion
 |  |
 | ------- |
@@ -695,6 +696,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/PrashantAmate/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/PrashantAmate/Leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/PrashantAmate/Leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/PrashantAmate/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/PrashantAmate/Leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Greedy
 |  |
