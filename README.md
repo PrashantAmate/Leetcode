@@ -1235,4 +1235,8 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/PrashantAmate/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/PrashantAmate/Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
