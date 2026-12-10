@@ -87,6 +87,7 @@
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/PrashantAmate/Leetcode/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3483-unique-3-digit-even-numbers](https://github.com/PrashantAmate/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/PrashantAmate/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
+| [3731-find-missing-elements](https://github.com/PrashantAmate/Leetcode/tree/master/3731-find-missing-elements) |
 | [3934-smallest-unique-subarray](https://github.com/PrashantAmate/Leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Two Pointers
 |  |
@@ -330,6 +331,7 @@
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/PrashantAmate/Leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3665-twisted-mirror-path-count](https://github.com/PrashantAmate/Leetcode/tree/master/3665-twisted-mirror-path-count) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/PrashantAmate/Leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3731-find-missing-elements](https://github.com/PrashantAmate/Leetcode/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/PrashantAmate/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/PrashantAmate/Leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3875-construct-uniform-parity-array-i](https://github.com/PrashantAmate/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
@@ -444,6 +446,7 @@
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/PrashantAmate/Leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/PrashantAmate/Leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/PrashantAmate/Leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3731-find-missing-elements](https://github.com/PrashantAmate/Leetcode/tree/master/3731-find-missing-elements) |
 | [3886-sum-of-sortable-integers](https://github.com/PrashantAmate/Leetcode/tree/master/3886-sum-of-sortable-integers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/PrashantAmate/Leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Divide and Conquer
