@@ -9,12 +9,12 @@ class Solution {
              int oldval = ele[0];
              int newval = ele[1];
 
-             int index = map.get(oldval);
+             int i = map.get(oldval);
 
-             nums[index] = newval;
+             nums[i] = newval;
              
              map.remove(oldval);
-             map.put(newval , index);
+             map.put(newval , i);
         }return nums;
     }
 }
