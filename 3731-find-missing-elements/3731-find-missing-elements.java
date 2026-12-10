@@ -1,12 +1,15 @@
 class Solution {
     public List<Integer> findMissingElements(int[] nums) {
-        Arrays.sort(nums);
-        HashSet<Integer> set = new HashSet<>(); 
+        HashSet<Integer> set = new HashSet<>();
         List<Integer> ans = new ArrayList<>();
-        for(int ele: nums) set.add(ele);
-        for(int i = nums[0];i<nums[nums.length-1];i++) {
-         if(!set.contains(i)) ans.add(i);
+        int min = Integer.MAX_VALUE, max = Integer.MIN_VALUE;
+        for(int ele : nums){
+            set.add(ele);
+            min = Math.min(min, ele);
+            max = Math.max(max, ele);
         }
-    return ans;
+        for(int i = min+1;i< max;i++){
+            if(!set.contains(i)) ans.add(i);
+        }return ans;
     }
 }
