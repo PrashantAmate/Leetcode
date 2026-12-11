@@ -308,6 +308,7 @@
 | [1944-number-of-visible-people-in-a-queue](https://github.com/PrashantAmate/Leetcode/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2073-time-needed-to-buy-tickets](https://github.com/PrashantAmate/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/PrashantAmate/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/PrashantAmate/Leetcode/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
 | [2256-minimum-average-difference](https://github.com/PrashantAmate/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/PrashantAmate/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/PrashantAmate/Leetcode/tree/master/2301-match-substring-after-replacement) |
