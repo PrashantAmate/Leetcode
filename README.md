@@ -74,6 +74,7 @@
 | [0706-design-hashmap](https://github.com/PrashantAmate/Leetcode/tree/master/0706-design-hashmap) |
 | [0720-longest-word-in-dictionary](https://github.com/PrashantAmate/Leetcode/tree/master/0720-longest-word-in-dictionary) |
 | [0792-number-of-matching-subsequences](https://github.com/PrashantAmate/Leetcode/tree/master/0792-number-of-matching-subsequences) |
+| [0804-unique-morse-code-words](https://github.com/PrashantAmate/Leetcode/tree/master/0804-unique-morse-code-words) |
 | [0817-linked-list-components](https://github.com/PrashantAmate/Leetcode/tree/master/0817-linked-list-components) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1096-brace-expansion-ii](https://github.com/PrashantAmate/Leetcode/tree/master/1096-brace-expansion-ii) |
@@ -288,6 +289,7 @@
 | [0735-asteroid-collision](https://github.com/PrashantAmate/Leetcode/tree/master/0735-asteroid-collision) |
 | [0746-min-cost-climbing-stairs](https://github.com/PrashantAmate/Leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0792-number-of-matching-subsequences](https://github.com/PrashantAmate/Leetcode/tree/master/0792-number-of-matching-subsequences) |
+| [0804-unique-morse-code-words](https://github.com/PrashantAmate/Leetcode/tree/master/0804-unique-morse-code-words) |
 | [0817-linked-list-components](https://github.com/PrashantAmate/Leetcode/tree/master/0817-linked-list-components) |
 | [0835-image-overlap](https://github.com/PrashantAmate/Leetcode/tree/master/0835-image-overlap) |
 | [0875-koko-eating-bananas](https://github.com/PrashantAmate/Leetcode/tree/master/0875-koko-eating-bananas) |
@@ -715,6 +717,7 @@
 | [0709-to-lower-case](https://github.com/PrashantAmate/Leetcode/tree/master/0709-to-lower-case) |
 | [0720-longest-word-in-dictionary](https://github.com/PrashantAmate/Leetcode/tree/master/0720-longest-word-in-dictionary) |
 | [0792-number-of-matching-subsequences](https://github.com/PrashantAmate/Leetcode/tree/master/0792-number-of-matching-subsequences) |
+| [0804-unique-morse-code-words](https://github.com/PrashantAmate/Leetcode/tree/master/0804-unique-morse-code-words) |
 | [0856-score-of-parentheses](https://github.com/PrashantAmate/Leetcode/tree/master/0856-score-of-parentheses) |
 | [0917-reverse-only-letters](https://github.com/PrashantAmate/Leetcode/tree/master/0917-reverse-only-letters) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/PrashantAmate/Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
