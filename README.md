@@ -196,6 +196,7 @@
 | [1544-make-the-string-great](https://github.com/PrashantAmate/Leetcode/tree/master/1544-make-the-string-great) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/PrashantAmate/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/PrashantAmate/Leetcode/tree/master/1944-number-of-visible-people-in-a-queue) |
+| [2104-sum-of-subarray-ranges](https://github.com/PrashantAmate/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/2487-remove-nodes-from-linked-list) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/PrashantAmate/Leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -320,6 +321,7 @@
 | [1992-find-all-groups-of-farmland](https://github.com/PrashantAmate/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2073-time-needed-to-buy-tickets](https://github.com/PrashantAmate/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/PrashantAmate/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/PrashantAmate/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/PrashantAmate/Leetcode/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
 | [2256-minimum-average-difference](https://github.com/PrashantAmate/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/PrashantAmate/Leetcode/tree/master/2295-replace-elements-in-an-array) |
@@ -929,6 +931,7 @@
 | [0503-next-greater-element-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0901-online-stock-span](https://github.com/PrashantAmate/Leetcode/tree/master/0901-online-stock-span) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/PrashantAmate/Leetcode/tree/master/1944-number-of-visible-people-in-a-queue) |
+| [2104-sum-of-subarray-ranges](https://github.com/PrashantAmate/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2487-remove-nodes-from-linked-list](https://github.com/PrashantAmate/Leetcode/tree/master/2487-remove-nodes-from-linked-list) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/PrashantAmate/Leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Design
