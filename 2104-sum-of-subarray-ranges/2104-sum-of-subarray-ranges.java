@@ -1,16 +1,23 @@
 class Solution {
     public long subArrayRanges(int[] nums) {
-       int n = nums.length ;
-       long c = 0;
-       for(int i = 0;i<n;i++){
-         int min = nums[i] , max = nums[i];
-        for(int j = i;j<n;j++){
-           
-            
-            min = Math.min(min , nums[j]);
-            max = Math.max(max , nums[j]) ;
-            c = c +(max -min) ;
-        }
-       } return c;
+        return sum(nums, true) - sum(nums, false);
+    }
+
+    public long sum(int[] nums, boolean max){
+        int n = nums.length;
+        long ans = 0;
+        Stack<Integer> st = new Stack<>();
+
+        for(int i = 0;i<= n;i++){
+            while(!st.isEmpty() && (i == n ||
+                (max ? nums[st.peek()] <nums[i] : nums[st.peek()] > nums[i]))){
+
+                int mid = st.pop() ,  right = i;
+                int left = st.isEmpty() ? -1 : st.peek();
+
+                long count = (long)(mid -left) * (right - mid);
+                ans += count * nums[mid];
+            }st.push(i);
+        } return ans;
     }
 }
