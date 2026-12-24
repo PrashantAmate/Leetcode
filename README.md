@@ -656,6 +656,7 @@
 | [0279-perfect-squares](https://github.com/PrashantAmate/Leetcode/tree/master/0279-perfect-squares) |
 | [0292-nim-game](https://github.com/PrashantAmate/Leetcode/tree/master/0292-nim-game) |
 | [0313-super-ugly-number](https://github.com/PrashantAmate/Leetcode/tree/master/0313-super-ugly-number) |
+| [0319-bulb-switcher](https://github.com/PrashantAmate/Leetcode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/PrashantAmate/Leetcode/tree/master/0326-power-of-three) |
 | [0371-sum-of-two-integers](https://github.com/PrashantAmate/Leetcode/tree/master/0371-sum-of-two-integers) |
 | [0396-rotate-function](https://github.com/PrashantAmate/Leetcode/tree/master/0396-rotate-function) |
@@ -1074,6 +1075,7 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/PrashantAmate/Leetcode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/PrashantAmate/Leetcode/tree/master/0319-bulb-switcher) |
 ## Game Theory
 |  |
 | ------- |
