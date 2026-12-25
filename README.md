@@ -402,6 +402,7 @@
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/PrashantAmate/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0662-maximum-width-of-binary-tree) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0671-second-minimum-node-in-a-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0841-keys-and-rooms](https://github.com/PrashantAmate/Leetcode/tree/master/0841-keys-and-rooms) |
 | [0897-increasing-order-search-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0897-increasing-order-search-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -429,6 +430,7 @@
 | [0287-find-the-duplicate-number](https://github.com/PrashantAmate/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0371-sum-of-two-integers](https://github.com/PrashantAmate/Leetcode/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/PrashantAmate/Leetcode/tree/master/0389-find-the-difference) |
+| [0672-bulb-switcher-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/PrashantAmate/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/PrashantAmate/Leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/PrashantAmate/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -664,6 +666,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/PrashantAmate/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/PrashantAmate/Leetcode/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/PrashantAmate/Leetcode/tree/master/0836-rectangle-overlap) |
 | [0908-smallest-range-i](https://github.com/PrashantAmate/Leetcode/tree/master/0908-smallest-range-i) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/PrashantAmate/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -1023,6 +1026,7 @@
 | [0617-merge-two-binary-trees](https://github.com/PrashantAmate/Leetcode/tree/master/0617-merge-two-binary-trees) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/PrashantAmate/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0841-keys-and-rooms](https://github.com/PrashantAmate/Leetcode/tree/master/0841-keys-and-rooms) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/PrashantAmate/Leetcode/tree/master/0993-cousins-in-binary-tree) |
