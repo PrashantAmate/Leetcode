@@ -1,18 +1,18 @@
 class Solution {
     public int[] nextGreaterElement(int[] nums1, int[] nums2) {
-        int n= nums1.length;
-       Map<Integer, Integer> map = new HashMap<>();
-        Deque<Integer> st = new ArrayDeque<>();
-        for (int num : nums2) {
-            while (!st.isEmpty() && st.peek() < num) {
-                map.put(st.pop(), num);
-            }
-            st.push(num);
-        }
-        int[] ans = new int[n];
-        for (int i = 0; i < n; i++) {
-         ans[i] = map.getOrDefault(nums1[i], -1);
-        }
+        int[] des = new int[10001];
+        Stack<Integer> st = new Stack<>();
 
-        return ans;
-}}
+        for(int i = nums2.length - 1;i>= 0;i--){
+            while(!st.isEmpty() && st.peek()<= nums2[i]){
+                st.pop();
+            }
+            des[nums2[i]] = st.isEmpty() ? -1 : st.peek();
+            st.push(nums2[i]);
+        }
+        int[] ans = new int[nums1.length];
+        for(int i = 0; i<nums1.length;i++){
+            ans[i] = des[nums1[i]];
+        }return ans;
+    }
+}
