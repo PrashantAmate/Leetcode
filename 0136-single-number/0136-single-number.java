@@ -1,9 +1,11 @@
 class Solution {
     public int singleNumber(int[] nums) {
-        int uniq = 0;
-        for (int num : nums) {
-            uniq ^= num;
-        }
-        return uniq;
+        HashSet<Integer> set = new HashSet<>();
+        for(int x :nums){
+            if(set.contains(x)) set.remove(x);
+           else  set.add(x);
+        } int i = 0;
+        for(int a : set) i = a;
+        return i ;
     }
 }
