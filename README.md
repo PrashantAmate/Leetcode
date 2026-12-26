@@ -299,6 +299,7 @@
 | [0804-unique-morse-code-words](https://github.com/PrashantAmate/Leetcode/tree/master/0804-unique-morse-code-words) |
 | [0817-linked-list-components](https://github.com/PrashantAmate/Leetcode/tree/master/0817-linked-list-components) |
 | [0835-image-overlap](https://github.com/PrashantAmate/Leetcode/tree/master/0835-image-overlap) |
+| [0861-score-after-flipping-matrix](https://github.com/PrashantAmate/Leetcode/tree/master/0861-score-after-flipping-matrix) |
 | [0875-koko-eating-bananas](https://github.com/PrashantAmate/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [0908-smallest-range-i](https://github.com/PrashantAmate/Leetcode/tree/master/0908-smallest-range-i) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/PrashantAmate/Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -435,6 +436,7 @@
 | [0371-sum-of-two-integers](https://github.com/PrashantAmate/Leetcode/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/PrashantAmate/Leetcode/tree/master/0389-find-the-difference) |
 | [0672-bulb-switcher-ii](https://github.com/PrashantAmate/Leetcode/tree/master/0672-bulb-switcher-ii) |
+| [0861-score-after-flipping-matrix](https://github.com/PrashantAmate/Leetcode/tree/master/0861-score-after-flipping-matrix) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/PrashantAmate/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/PrashantAmate/Leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/PrashantAmate/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -634,6 +636,7 @@
 | [0419-battleships-in-a-board](https://github.com/PrashantAmate/Leetcode/tree/master/0419-battleships-in-a-board) |
 | [0463-island-perimeter](https://github.com/PrashantAmate/Leetcode/tree/master/0463-island-perimeter) |
 | [0835-image-overlap](https://github.com/PrashantAmate/Leetcode/tree/master/0835-image-overlap) |
+| [0861-score-after-flipping-matrix](https://github.com/PrashantAmate/Leetcode/tree/master/0861-score-after-flipping-matrix) |
 | [1020-number-of-enclaves](https://github.com/PrashantAmate/Leetcode/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/PrashantAmate/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/PrashantAmate/Leetcode/tree/master/1260-shift-2d-grid) |
@@ -792,6 +795,7 @@
 | [0435-non-overlapping-intervals](https://github.com/PrashantAmate/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/PrashantAmate/Leetcode/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0678-valid-parenthesis-string](https://github.com/PrashantAmate/Leetcode/tree/master/0678-valid-parenthesis-string) |
+| [0861-score-after-flipping-matrix](https://github.com/PrashantAmate/Leetcode/tree/master/0861-score-after-flipping-matrix) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/PrashantAmate/Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/PrashantAmate/Leetcode/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/PrashantAmate/Leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
