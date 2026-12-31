@@ -1209,6 +1209,7 @@
 | [0547-number-of-provinces](https://github.com/PrashantAmate/Leetcode/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/PrashantAmate/Leetcode/tree/master/0841-keys-and-rooms) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/PrashantAmate/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/PrashantAmate/Leetcode/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/PrashantAmate/Leetcode/tree/master/2076-process-restricted-friend-requests) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/PrashantAmate/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/PrashantAmate/Leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
